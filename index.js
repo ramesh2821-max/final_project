@@ -1,8 +1,8 @@
 const TelegramBot = require('node-telegram-bot-api');
 const { NlpManager } = require('node-nlp');
 const request = require('request');
+const token = process.env.BOT_TOKEN;
 
-const token = '8442714733:AAERXnB9v_mb4SqxPa-3m-rJVSsuvEgJDyg';
 const bot = new TelegramBot(token, { polling: true });
 
 
